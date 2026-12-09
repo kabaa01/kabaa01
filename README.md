@@ -1,16 +1,14 @@
-## Hi there 👋
+John Brian Kabaa Kamau
+Physicist turned risk and technology builder in Limuru, Kenya. Founder of BellTower (2014).
+BellTower won the Grand Prix of the Lexus Design Award 2020 for "Open Source Communities".
+What I build: small, open, tested
+open-audit-kit: an open, offline verifier for signed sensor records, with a plain scorecard. Prototype; simulated data only.
+msimamo-table-banking-demo: a table banking ledger that runs in the browser with no server. MIT licence; unit and browser tests.
+Life101: Compass Guide, a private on-device guide to leadership, relationships and conflict.
+Logistics-ke: a transport marketplace app for Kenya (prototype).
 
-<!--
-**kabaa01/kabaa01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+How I work
+Test first. Say what a tool does not do. Keep a log of failures. Release under open licences.
+Not my work
+Forks here (Auto-GPT, datumbox-framework, Qubie) are other people's code, kept for study.
+Contact: kabaa01@yahoo.com
